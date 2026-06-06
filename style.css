@@ -1,0 +1,274 @@
+/* ==========================================================================
+   1. GLOBAL STYLES & VARIABLES
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #0b0f19; /* Hitam pekat premium */
+    color: #e2e8f0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 680px;
+    width: 100%;
+}
+
+/* ==========================================================================
+   2. PREMIUM CARD STYLES
+   ========================================================================== */
+.profile-card, .main-card {
+    background: #111827; /* Abu-abu gelap elegan */
+    border: 1px solid #1f2937;
+    border-radius: 24px;
+    padding: 32px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Efek hover melayang dengan border menyala halus */
+.profile-card:hover, .main-card:hover {
+    transform: translateY(-4px);
+    border-color: #3b82f6;
+    box-shadow: 0 12px 40px rgba(59, 130, 246, 0.15);
+}
+
+/* ==========================================================================
+   3. PROFILE SECTION STYLES
+   ========================================================================== */
+.profile-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.avatar-wrapper {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.profile-pic {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #1f2937;
+    transition: border-color 0.3s;
+}
+
+/* Dot hijau indikator online/aktif ala discord/linkedin */
+.status-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    width: 18px;
+    height: 18px;
+    background-color: #10b981;
+    border: 3px solid #111827;
+    border-radius: 50%;
+}
+
+.profile-card:hover .profile-pic {
+    border-color: #3b82f6;
+}
+
+h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+}
+
+/* Efek teks warna gradasi */
+.gradient-text {
+    background: linear-gradient(to right, #3b82f6, #8b5cf6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.school {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.click-tip {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #3b82f6;
+    font-weight: 600;
+    opacity: 0.6;
+    transition: opacity 0.3s;
+}
+
+.profile-card:hover .click-tip {
+    opacity: 1;
+}
+
+/* ==========================================================================
+   4. SKILLS & CONTENT STYLES
+   ========================================================================== */
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.card-header h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #f1f5f9;
+}
+
+.card-desc {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.skills-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.skill-item {
+    background: #1f2937;
+    padding: 14px 20px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border: 1px solid transparent;
+    transition: all 0.2s;
+}
+
+.skill-item:hover {
+    background: #2563eb12;
+    border-color: #2563eb4d;
+    transform: translateX(4px);
+}
+
+.skill-icon {
+    font-size: 1.2rem;
+}
+
+.skill-name {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #cbd5e1;
+}
+
+/* ==========================================================================
+   5. BUTTONS & ACTIONS
+   ========================================================================== */
+.contact-card {
+    text-align: center;
+}
+.contact-card p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+.contact-actions, .back-action {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 12px 28px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.btn-secondary {
+    background: #1f2937;
+    color: #cbd5e1;
+    border: 1px solid #374151;
+}
+
+.btn-secondary:hover {
+    background: #374151;
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   6. ABOUT PAGE SPECIFIC
+   ========================================================================== */
+.about-content p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    font-size: 1rem;
+    margin-bottom: 16px;
+}
+
+blockquote {
+    background: #1f2937;
+    border-left: 4px solid #8b5cf6;
+    padding: 14px 20px;
+    border-radius: 0 14px 14px 0;
+    font-style: italic;
+    color: #94a3b8;
+    margin: 20px 0;
+}
+
+.back-action {
+    margin-top: 32px;
+    border-top: 1px solid #1f2937;
+    padding-top: 24px;
+}
+
+/* ==========================================================================
+   7. ANIMATIONS
+   ========================================================================== */
+.page-animation {
+    animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
